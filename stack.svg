@@ -24,6 +24,7 @@
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.101;1"/><rect x="307.4" y="65" width="72.5" height="30" rx="8" class="chip s"/><text x="343.6" y="85.0" text-anchor="middle" class="t s">Swift</text></g>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.115;1"/><rect x="388.9" y="65" width="63.6" height="30" rx="8" class="chip s"/><text x="420.7" y="85.0" text-anchor="middle" class="t s">Bash</text></g>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.130;1"/><rect x="461.5" y="65" width="54.7" height="30" rx="8" class="chip s"/><text x="488.9" y="85.0" text-anchor="middle" class="t s">SQL</text></g>
+  <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.137;1"/><rect x="525.2" y="65" width="45.7" height="30" rx="8" class="chip s"/><text x="548.1" y="85.0" text-anchor="middle" class="t s">PHP</text></g>
   <rect x="32" y="105.0" width="736" height="1" fill="#141B27"/>
   <text x="32" y="135.0" class="lab">foundations</text>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.144;1"/><rect x="180.0" y="115" width="54.7" height="30" rx="8" class="chip s"/><text x="207.3" y="135.0" text-anchor="middle" class="t s">DSA</text></g>
@@ -45,9 +46,11 @@
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.317;1"/><rect x="180.0" y="254" width="125.9" height="30" rx="8" class="chip"/><text x="242.9" y="274.0" text-anchor="middle" class="t">Spring Boot</text></g>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.332;1"/><rect x="314.9" y="254" width="90.3" height="30" rx="8" class="chip"/><text x="360.0" y="274.0" text-anchor="middle" class="t">Node.js</text></g>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.346;1"/><rect x="414.2" y="254" width="72.5" height="30" rx="8" class="chip"/><text x="450.4" y="274.0" text-anchor="middle" class="t">React</text></g>
+  <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.380;1"/><rect x="495.7" y="254" width="99.1" height="30" rx="8" class="chip"/><text x="545.2" y="274.0" text-anchor="middle" class="t">MediaWiki</text></g>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.361;1"/><rect x="180.0" y="293" width="90.3" height="30" rx="8" class="chip"/><text x="225.2" y="313.0" text-anchor="middle" class="t">Next.js</text></g>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.375;1"/><rect x="279.3" y="293" width="117.0" height="30" rx="8" class="chip"/><text x="337.8" y="313.0" text-anchor="middle" class="t">PostgreSQL</text></g>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.389;1"/><rect x="405.3" y="293" width="90.3" height="30" rx="8" class="chip"/><text x="450.5" y="313.0" text-anchor="middle" class="t">MongoDB</text></g>
+  <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.390;1"/><rect x="504.6" y="293" width="81.3" height="30" rx="8" class="chip"/><text x="545.2" y="313.0" text-anchor="middle" class="t">PHPUnit</text></g>
   <rect x="32" y="333.0" width="736" height="1" fill="#141B27"/>
   <text x="32" y="363.0" class="lab">mobile</text>
   <g opacity="1"><animate attributeName="opacity" dur="1.6s" fill="freeze" values="0;0;1" keyTimes="0;0.404;1"/><rect x="180.0" y="343" width="90.3" height="30" rx="8" class="chip"/><text x="225.2" y="363.0" text-anchor="middle" class="t">Flutter</text></g>
